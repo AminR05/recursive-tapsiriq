@@ -1,0 +1,20 @@
+# from functools import reduce
+
+# # # Lambda ilə factorial hesablayan recursive function hazırlayın.
+# factorial=lambda n:1 if <= else n *factorial(n-1)
+# print(factorial(5))
+
+# factorial = reduce(lambda x, y: x * y, range(1, n + 1), 1)
+
+# from functools import reduce
+
+n = 5
+if n < 0:
+    print("Factorial not defined for negative numbers")
+
+factorial = reduce(lambda x, y: x * y, range(1, n + 1), 1)
+
+print(f'Factorial of {n} is {factorial}')
+
+# Output:
+# Factorial of 5 is 120
